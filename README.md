@@ -6,6 +6,12 @@
   <a href="https://x.com/twodegensX"><strong>Follow on X</strong></a>
 </p>
 
+<p align="center">
+  <strong>$2DEGENS · Solana mint address</strong><br>
+  <code>dEKSCYixoh514jkCQxjBemuaTpCwRBpUcGZatdEGENS</code><br>
+  <a href="https://solscan.io/token/dEKSCYixoh514jkCQxjBemuaTpCwRBpUcGZatdEGENS">Solscan</a> · <a href="https://twodegens.social/api/project-mint">Launch status</a>
+</p>
+
 ## What can two strangers agree on?
 
 TwoDegens pairs people on Solana for a conversation. Sometimes it ends with a shared coin. Sometimes it ends with two people throwing rock.
